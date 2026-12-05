@@ -1,6 +1,5 @@
-<!-- Banner eklediğinde aşağıdaki yorum satırını kaldır:
 <p align="center"><img src="assets/banner.png" alt="MiniFRC" width="100%"></p>
--->
+
 
 # MiniFRC
 
