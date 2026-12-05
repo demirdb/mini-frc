@@ -154,6 +154,9 @@ class MiniFRCDriverStation:
         self.disable_robot()
 
     def enable_robot(self):
+        self.root.focus_set()
+        self.keys_pressed.clear()
+
         if not self.estopped and not self.robot_estopped:
             self.enabled = True
 

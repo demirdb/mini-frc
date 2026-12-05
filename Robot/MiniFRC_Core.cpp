@@ -153,6 +153,16 @@ void MiniFRC::update() {
         stopAllMotors();
     }
 
+    // Robot devre disiyken tum motorlari durdur
+    if (!isEnabled()) {
+        stopAllMotors();
+    }
+
+    if (_hasDS && (millis() - _lastTelTime >= 100)) {
+        _sendTelemetry();
+        _lastTelTime = millis();
+    }
+
     if (_hasDS && (millis() - _lastTelTime >= 100)) {
         _sendTelemetry();
         _lastTelTime = millis();
