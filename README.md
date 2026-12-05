@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.png" alt="MiniFRC" width="100%"></p>
+<p align="center"><img src="Assets/banner.png" alt="MiniFRC" width="100%"></p>
 
 
 # MiniFRC
